@@ -1,0 +1,17 @@
+{
+  "name": "haimana-radio-app",
+  "version": "1.2.0",
+  "description": "Haimana Radio - DJ GOP Ovidiu Studio (Web & Android APK)",
+  "scripts": {
+    "cap:sync": "npx cap sync android",
+    "cap:add:android": "npx cap add android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/browser": "^6.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  }
+}
